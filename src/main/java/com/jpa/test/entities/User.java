@@ -9,15 +9,15 @@ import jakarta.persistence.Table;
 @Entity
 @Table(name = "student_details")
 public class User {
-	
+
 	@Id
 	@GeneratedValue(strategy = GenerationType.AUTO)
 	private int id;
-	
+
 	private String name;
-	
+
 	private String city;
-	
+
 	private String status;
 
 	public int getId() {
@@ -69,8 +69,5 @@ public class User {
 	public String toString() {
 		return "User [id=" + id + ", name=" + name + ", city=" + city + ", status=" + status + "]";
 	}
-	
-	
-	
 
 }
